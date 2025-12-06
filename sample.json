@@ -1,0 +1,247 @@
+[
+    {
+        "Day": "Monday",
+        "Course Code": "20XT88",
+        "Course Name": "Research Specialization Lab - I",
+        "Room": "CSL 2",
+        "Period": 1
+    },
+    {
+        "Day": "Monday",
+        "Course Code": "20XT88",
+        "Course Name": "Research Specialization Lab - I",
+        "Room": "CSL 2",
+        "Period": 2
+    },
+    {
+        "Day": "Monday",
+        "Course Code": "20XTOD",
+        "Course Name": "Data Privacy",
+        "Room": "J511",
+        "Period": 3
+    },
+    {
+        "Day": "Monday",
+        "Course Code": "20XTE1",
+        "Course Name": "Reinforcement Learning",
+        "Room": "J511",
+        "Period": 4
+    },
+    {
+        "Day": "Monday",
+        "Course Code": "20XT86",
+        "Course Name": "Parallel and Distributed Computing Lab",
+        "Room": "OCL",
+        "Period": 5
+    },
+    {
+        "Day": "Monday",
+        "Course Code": "20XT86",
+        "Course Name": "Parallel and Distributed Computing Lab",
+        "Room": "OCL",
+        "Period": 6
+    },
+    {
+        "Day": "Monday",
+        "Course Code": "20XT83",
+        "Course Name": "Data Mining",
+        "Room": "J510",
+        "Period": 7
+    },
+    {
+        "Day": "Monday",
+        "Course Code": "TWM",
+        "Course Name": "Tutor Ward Meeting",
+        "Room": "J510",
+        "Period": 8
+    },
+    {
+        "Day": "Tuesday",
+        "Course Code": "20XT83",
+        "Course Name": "Data Mining",
+        "Room": "J511",
+        "Period": 1
+    },
+    {
+        "Day": "Tuesday",
+        "Course Code": "20XT83",
+        "Course Name": "Data Mining",
+        "Room": "J511",
+        "Period": 2
+    },
+    {
+        "Day": "Tuesday",
+        "Course Code": "20XTE1",
+        "Course Name": "Reinforcement Learning",
+        "Room": "A305",
+        "Period": 3
+    },
+    {
+        "Day": "Tuesday",
+        "Course Code": "20XT81",
+        "Course Name": "Deep Learning",
+        "Room": "A307",
+        "Period": 4
+    },
+    {
+        "Day": "Tuesday",
+        "Course Code": "20XTOD",
+        "Course Name": "Data Privacy",
+        "Room": "J510",
+        "Period": 5
+    },
+    {
+        "Day": "Tuesday",
+        "Course Code": "SMR",
+        "Course Name": "Seminar",
+        "Room": "J510",
+        "Period": 6
+    },
+    {
+        "Day": "Tuesday",
+        "Course Code": "20XT82",
+        "Course Name": "Parallel and Distributed Computing",
+        "Room": "J510",
+        "Period": 7
+    },
+    {
+        "Day": "Wednesday",
+        "Course Code": "20XT86",
+        "Course Name": "Parallel and Distributed Computing Lab",
+        "Room": "DSL",
+        "Period": 1
+    },
+    {
+        "Day": "Wednesday",
+        "Course Code": "20XT86",
+        "Course Name": "Parallel and Distributed Computing Lab",
+        "Room": "DSL",
+        "Period": 2
+    },
+    {
+        "Day": "Wednesday",
+        "Course Code": "20XT87",
+        "Course Name": "Data Mining Lab",
+        "Room": "CSL 1",
+        "Period": 3
+    },
+    {
+        "Day": "Wednesday",
+        "Course Code": "20XT87",
+        "Course Name": "Data Mining Lab",
+        "Room": "CSL 1",
+        "Period": 4
+    },
+    {
+        "Day": "Wednesday",
+        "Course Code": "20XTE1",
+        "Course Name": "Reinforcement Learning",
+        "Room": "J512",
+        "Period": 5
+    },
+    {
+        "Day": "Wednesday",
+        "Course Code": "20XT81",
+        "Course Name": "Deep Learning",
+        "Room": "J510",
+        "Period": 6
+    },
+    {
+        "Day": "Wednesday",
+        "Course Code": "20XT81",
+        "Course Name": "Deep Learning",
+        "Room": "J510",
+        "Period": 7
+    },
+    {
+        "Day": "Thursday",
+        "Course Code": "20XTOD",
+        "Course Name": "Data Privacy",
+        "Room": "SIL",
+        "Period": 1
+    },
+    {
+        "Day": "Thursday",
+        "Course Code": "20XTOD",
+        "Course Name": "Data Privacy",
+        "Room": "SIL",
+        "Period": 2
+    },
+    {
+        "Day": "Thursday",
+        "Course Code": "20XT82",
+        "Course Name": "Parallel and Distributed Computing",
+        "Room": "J508",
+        "Period": 3
+    },
+    {
+        "Day": "Thursday",
+        "Course Code": "20XTOD",
+        "Course Name": "Data Privacy",
+        "Room": "J508",
+        "Period": 4
+    },
+    {
+        "Day": "Thursday",
+        "Course Code": "20XT87",
+        "Course Name": "Data Mining Lab",
+        "Room": "CSL 1",
+        "Period": 5
+    },
+    {
+        "Day": "Thursday",
+        "Course Code": "20XT87",
+        "Course Name": "Data Mining Lab",
+        "Room": "CSL 1",
+        "Period": 6
+    },
+    {
+        "Day": "Thursday",
+        "Course Code": "20XT81",
+        "Course Name": "Deep Learning",
+        "Room": "J512",
+        "Period": 7
+    },
+    {
+        "Day": "Friday",
+        "Course Code": "20XT82",
+        "Course Name": "Parallel and Distributed Computing",
+        "Room": "J510",
+        "Period": 1
+    },
+    {
+        "Day": "Friday",
+        "Course Code": "20XT81",
+        "Course Name": "Deep Learning",
+        "Room": "J510",
+        "Period": 2
+    },
+    {
+        "Day": "Friday",
+        "Course Code": "20XTE1",
+        "Course Name": "Reinforcement Learning",
+        "Room": "CSL 1",
+        "Period": 3
+    },
+    {
+        "Day": "Friday",
+        "Course Code": "20XTE1",
+        "Course Name": "Reinforcement Learning",
+        "Room": "CSL 1",
+        "Period": 4
+    },
+    {
+        "Day": "Friday",
+        "Course Code": "20XT88",
+        "Course Name": "Research Specialization Lab - I",
+        "Room": "CSL 2",
+        "Period": 6
+    },
+    {
+        "Day": "Friday",
+        "Course Code": "20XT88",
+        "Course Name": "Research Specialization Lab - I",
+        "Room": "CSL 2",
+        "Period": 7
+    }
+]
